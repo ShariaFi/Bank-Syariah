@@ -1,0 +1,6 @@
+{
+  "name": "Mizan Core Banking",
+  "description": "Islamic Core Banking & Trade Finance Engine with deterministic minor-unit accounting, Firebase Admin server boundary, and Odoo-style operational shell.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
